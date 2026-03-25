@@ -1,0 +1,1 @@
+st.caption("Model: Random Forest Regressor | Dataset: UCI Energy Efficiency | R² Score: 0.9977")
