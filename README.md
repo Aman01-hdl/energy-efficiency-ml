@@ -16,3 +16,4 @@ UCI Energy Efficiency Dataset — 768 buildings, 8 features
 ## How to Run
 pip install -r requirements.txt
 streamlit run app.py
+Live link - https://energy-efficiency-ml-iuuamcjryxc9vfrcfxjjzm.streamlit.app/
